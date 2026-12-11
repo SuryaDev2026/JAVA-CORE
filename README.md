@@ -1,0 +1,54 @@
+# ☕ JAVA CORE
+
+> **JAVA DEV JOURNEY STARTED ON 11DEC 2026**
+>
+> This repository is dedicated strictly to **Core Java** fundamentals, notes, and hands-on practice programs (Spring Boot / full-stack development will be built in separate repositories later).
+
+---
+
+## Day 1 Notes — How Java & IntelliJ IDEA Work (11 Dec 2026)
+
+### 1. How a Java Program Runs (Under the Hood)
+
+```text
+src/HelloWorld.java  ──(1. javac Compiler)──▶  out/.../HelloWorld.class  ──(2. JVM)──▶  Console Output
+  (Human-readable)                               (Bytecode for JVM)                       (Result)
+```
+
+1. **Compile (`javac`):** Converts your `.java` source code into `.class` **bytecode**.
+2. **Execute (`java` / JVM):** The Java Virtual Machine reads the `.class` bytecode and runs your program.
+
+---
+
+### 2. IntelliJ IDEA Sidebar — What Every File & Folder Means
+
+| Item in Sidebar | Purpose | Should you edit it? |
+|---|---|---|
+| **`src/`** *(blue folder)* | **Source Root.** All your `.java` files and packages live here. Always create new classes inside `src/`. | ✅ Yes — write all code here |
+| **`out/`** *(brown/orange folder)* | **Compiled Output.** Stores auto-generated `.class` bytecode files created when you run code. Clicking a `.class` file only shows a *decompiled preview* (`Decompiled .class file`). | ❌ Never edit or push to GitHub |
+| **`.idea/`** | IntelliJ's internal project configuration (SDK version, run configs, editor state). | ❌ Do not touch |
+| **`<project>.iml`** | IntelliJ Module file describing module paths and dependencies. | ❌ Do not touch |
+| **`.gitignore`** | Tells Git to ignore auto-generated files (`out/`, `.idea/`, `*.iml`, `*.class`) so only clean source code is pushed to GitHub. | ⚙️ Rarely (keep clean) |
+| **`External Libraries`** | Your installed **JDK** (e.g., Java 25) containing built-in classes like `String`, `System`, `Scanner`, `ArrayList`, etc. | 👀 Read-only reference |
+| **`Scratches and Consoles`** | Temporary scratchpad files for quick experiments without adding them to your project. | 🧪 Optional |
+
+---
+
+### 3. Key IntelliJ & Java Rules to Remember
+
+1. **Why did `helloworld` appear without `.java` while `Main.java` appeared with `.java`?**
+   - Both are `.java` files on disk.
+   - When a file contains a single standard `public class ClassName { ... }`, IntelliJ hides `.java` in the sidebar and shows the **Class (`C`)** icon.
+   - In **Java 25**, a *compact source file* (just `void main() { ... }` without `class Main { ... }`) has no explicit class declaration, so IntelliJ displays the full filename `Main.java`.
+2. **Why does the green ▶ Run button appear on some files and not others?**
+   - Java starts execution at the **`main` method** (the entry point).
+   - A file without `main` cannot be run directly, and if no other class calls it, IntelliJ labels it `no usages`.
+3. **Standard `main` signature rule:**
+   - Even though Java 25 allows `void main()`, always write **`public static void main(String[] args)`** so your code works everywhere (Java 17, Java 21, Spring Boot, and coding platforms).
+4. **Naming conventions:**
+   - **Class names** use `PascalCase` (e.g., `HelloWorld`, not `helloworld`) and **must match the filename** (`HelloWorld.java`).
+
+---
+
+## 📂 Programs in This Repo
+- [01-basics/HelloWorld.java](src/basics/HelloWorld.java) — Step-by-step Core Java starter program (entry point, printing, variables, loop, and calling a helper method).
