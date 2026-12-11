@@ -50,5 +50,44 @@ src/HelloWorld.java  ──(1. javac Compiler)──▶  out/.../HelloWorld.clas
 
 ---
 
-## 📂 Programs in This Repo
-- [01-basics/HelloWorld.java](src/basics/HelloWorld.java) — Step-by-step Core Java starter program (entry point, printing, variables, loop, and calling a helper method).
+## Java Comments (11 Dec 2026)
+
+Comments are notes we write inside the code for ourselves or other developers. The Java compiler ignores them completely, so they do not affect how the program runs or its speed.
+
+### Types of Comments in Java
+
+1. **Single-line comment (`//`)**
+   Used for short notes on one line, or to quickly disable a line of code while testing.
+   ```java
+   // This line is ignored by Java
+   int age = 22; // inline comment after code
+   ```
+   - IntelliJ shortcut: `Ctrl + /`
+
+2. **Multi-line comment (`/* ... */`)**
+   Used when a note takes multiple lines or when commenting out a block of code.
+   ```java
+   /*
+     This whole block
+     will be ignored by the compiler.
+   */
+   ```
+   - IntelliJ shortcut: `Ctrl + Shift + /`
+
+3. **Documentation / Javadoc comment (`/** ... */`)**
+   Placed right above a class or method to describe what it does. Tools like `javadoc` can turn these into HTML documentation, and IntelliJ shows them when you hover over a method.
+   ```java
+   /**
+    * Adds two numbers and returns the sum.
+    */
+   ```
+
+### Things to Keep in Mind
+- Comments are for explaining **why** something is done, not **what** obvious code does (for example, avoid writing `// increment i` above `i++`).
+- You cannot nest `/* ... */` inside another `/* ... */` — it will cause a compile error.
+
+---
+
+## Programs in This Repo
+- [HelloWorld.java](src/basics/HelloWorld.java) — Basic starter program (entry point, printing, variables, loop, helper method).
+- [CommentsDemo.java](src/basics/CommentsDemo.java) — Examples of single-line, multi-line, and Javadoc comments.
