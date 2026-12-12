@@ -88,6 +88,21 @@ Comments are notes we write inside the code for ourselves or other developers. T
 
 ---
 
+## Variables & Primitive Data Types (12 Dec 2026)
+
+Java is a **statically typed** language, which means every variable must have a declared type before you use it.
+
+### The 8 Primitive Data Types
+- **Whole numbers:** `byte` (1 byte), `short` (2 bytes), `int` (4 bytes — most common), `long` (8 bytes — add `L` at the end, e.g. `10000000000L`).
+- **Decimals:** `float` (4 bytes — add `f`, e.g. `9.5f`), `double` (8 bytes — default for decimals).
+- **Character:** `char` (2 bytes, single quotes like `'A'`).
+- **Boolean:** `boolean` (`true` or `false`).
+
+`String` is **not** a primitive type — it is a class (reference type) and uses double quotes (`"Surya"`).
+
+---
+
 ## Programs in This Repo
 - [HelloWorld.java](src/basics/HelloWorld.java) — Basic starter program (entry point, printing, variables, loop, helper method).
 - [CommentsDemo.java](src/basics/CommentsDemo.java) — Examples of single-line, multi-line, and Javadoc comments.
+- [VariablesAndTypesDemo.java](src/basics/VariablesAndTypesDemo.java) — Examples of variables and all 8 primitive data types.
